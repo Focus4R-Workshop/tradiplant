@@ -138,7 +138,7 @@
 :root[data-theme=dark] .profile-row input[type=file]::file-selector-button {background:var(--surface-selected);color:var(--ink)}
 :root[data-theme=dark] .toast {background:var(--green);color:var(--accent-ink)}
 :root[data-theme=dark] dialog::backdrop {background:#060e09b5}
-@media(max-width:720px){
+@container phone (max-width:720px){
   .heading p,.detail-copy .intro{font-size:.86rem}
   .theme-toggle,.profile-link{width:41px;height:41px}
   .theme-toggle svg{width:17px;height:17px}
@@ -261,7 +261,7 @@
 .journal-recent {margin-top:15px}
 .journal-recent button {width:100%;display:flex;align-items:center;gap:6px;min-height:42px;padding:4px 3px;border:0;border-top:1px solid var(--line);background:transparent;text-align:start;font-size:.79rem}
 .journal-recent button small {margin-inline-start:auto;text-align:end;color:var(--muted)}
-@media(max-width:720px){
+@container phone (max-width:720px){
   .journal-layout {grid-template-columns:minmax(0,1fr);gap:10px}
 }
 
@@ -296,7 +296,7 @@
 .news-detail .news-copy h2 {margin:10px 0 0;font-size:1.38rem}
 .news-detail ul {margin:0;padding-inline-start:20px;color:var(--muted);font-size:.87rem;line-height:1.48}
 .news-detail li+li {margin-top:5px}
-@media(max-width:720px){
+@container phone (max-width:720px){
   nav {
     display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.24fr) minmax(0,.91fr) minmax(0,1.12fr) minmax(0,.91fr);
     gap:2px;padding-inline:5px
