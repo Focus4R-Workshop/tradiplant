@@ -113,7 +113,7 @@ function renderHome() {
   <a class="portal" href="#corps"><div class="portal-copy"><h2>Explorer les symptômes</h2><span class="portal-action">Accès direct ${icon('arrow')}</span></div><div class="portal-visual" aria-hidden="true"><img src="./atlas-personnage.png" alt=""></div></a></div>
   <section><div class="section-title"><h2>Les plantes</h2><a href="#explorer">Tout explorer ↗</a></div>${grid(plants)}</section>
   ${medicalNote()}`;
-  main.querySelector('.home-greeting').textContent = profile.name === defaultProfileName ? 'Bonjour' : `Bonjour ${profile.name.split(/\s+/)[0]}`;
+  main.querySelector('.home-greeting').textContent = `Bonjour ${profile.name.trim().split(/\s+/)[0] || 'Gary'}`;
 }
 
 function renderResults() {
@@ -285,7 +285,7 @@ function renderFavorites() {
 }
 
 const profileKey = 'tradiplant-profile-v1';
-const defaultProfileName = 'Visiteur';
+const defaultProfileName = 'Gary Mares';
 let profile = {name:defaultProfileName,photo:''};
 try {
   const saved = JSON.parse(localStorage.getItem(profileKey) || 'null');
